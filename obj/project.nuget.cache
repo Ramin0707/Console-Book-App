@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "qS8yZXB08X8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ramin\\source\\repos\\Book Application\\Book Application\\Book Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ramin\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\10.0.6\\microsoft.bcl.asyncinterfaces.10.0.6.nupkg.sha512",
+    "C:\\Users\\Ramin\\.nuget\\packages\\microsoft.bcl.timeprovider\\10.0.6\\microsoft.bcl.timeprovider.10.0.6.nupkg.sha512",
+    "C:\\Users\\Ramin\\.nuget\\packages\\spectre.console\\0.55.2\\spectre.console.0.55.2.nupkg.sha512",
+    "C:\\Users\\Ramin\\.nuget\\packages\\spectre.console.ansi\\0.55.2\\spectre.console.ansi.0.55.2.nupkg.sha512",
+    "C:\\Users\\Ramin\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}

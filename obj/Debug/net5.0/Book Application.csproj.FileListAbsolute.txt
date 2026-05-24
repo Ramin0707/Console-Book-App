@@ -1,0 +1,21 @@
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Book Application.exe
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Book Application.deps.json
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Book Application.runtimeconfig.json
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Book Application.runtimeconfig.dev.json
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Book Application.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Book Application.pdb
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.AssemblyInfoInputs.cache
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.AssemblyInfo.cs
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.csproj.CoreCompileInputs.cache
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\refint\Book Application.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.pdb
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.genruntimeconfig.cache
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\ref\Book Application.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Microsoft.Bcl.TimeProvider.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Spectre.Console.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\bin\Debug\net5.0\Spectre.Console.Ansi.dll
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book Application.csproj.AssemblyReference.cache
+C:\Users\Ramin\source\repos\Book Application\Book Application\obj\Debug\net5.0\Book App.8214FC69.Up2Date
